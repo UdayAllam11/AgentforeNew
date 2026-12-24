@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project_Date__c</fullName>
+    <label>Project Date</label>
+    <description>Date associated with the project, used for scheduling and date-based reporting.</description>
+    <inlineHelpText>Enter the date for this project (for example, its start date).</inlineHelpText>
+    <type>Date</type>
+    <required>false</required>
+</CustomField>
